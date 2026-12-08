@@ -206,7 +206,7 @@ const resources = {
       九巴紅: "KMB Red",
       九巴綠: "KMB Green",
       九巴金: "KMB Gold",
-      龍運巴士: "Long Win",
+      龍運巴士: "LWB",
       城巴: "Citybus",
       城巴機場快線: "Cityflyer",
       新巴: "NWFB",
