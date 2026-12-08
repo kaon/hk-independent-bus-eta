@@ -150,7 +150,7 @@ export const THEME_PRESETS: ThemePreset[] = [
   },
   {
     id: "HK_Tram_Green",
-    name: "電車",
+    name: "香港電車",
     colors: {
       light: {
         background: "#7fd1b0",
