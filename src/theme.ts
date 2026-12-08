@@ -136,9 +136,9 @@ export const THEME_PRESETS: ThemePreset[] = [
     colors: {
       light: {
         background: "#c0c0c0",
-        primary: "#c22745",
+        primary: "#b3203d",
         eta: "#1b5596",
-        secondary: "#c22745",
+        secondary: "#b3203d",
       },
       dark: {
         background: "#404040",
@@ -178,9 +178,9 @@ export const THEME_PRESETS: ThemePreset[] = [
       },
       dark: {
         background: "#003d35",
-        primary: "#007749",
+        primary: "#7fce9a",
         eta: "#ffffff",
-        secondary: "#007749",
+        secondary: "#7fce9a",
       },
     },
   },
@@ -196,9 +196,9 @@ export const THEME_PRESETS: ThemePreset[] = [
       },
       dark: {
         background: "#5a090d",
-        primary: "#ed1b23",
-        eta: "#ed1b23",
-        secondary: "#ed1b23",
+        primary: "#ff6b72",
+        eta: "#ff6b72",
+        secondary: "#ff6b72",
       },
     },
   },
@@ -225,16 +225,16 @@ export const THEME_PRESETS: ThemePreset[] = [
     name: "九巴金",
     colors: {
       light: {
-        background: "#b9a070",
+        background: "#d9c39d",
         primary: "#694926",
         eta: "#694926",
         secondary: "#694926",
       },
       dark: {
         background: "#694926",
-        primary: "#b9a070",
-        eta: "#b9a070",
-        secondary: "#b9a070",
+        primary: "#d9c39d",
+        eta: "#d9c39d",
+        secondary: "#d9c39d",
       },
     },
   },
@@ -244,9 +244,9 @@ export const THEME_PRESETS: ThemePreset[] = [
     colors: {
       light: {
         background: "#ffb38a",
-        primary: "#f05621",
-        eta: "#f05621",
-        secondary: "#f05621",
+        primary: "#a6360d",
+        eta: "#a6360d",
+        secondary: "#a6360d",
       },
       dark: {
         background: "#3c1405",
@@ -298,15 +298,15 @@ export const THEME_PRESETS: ThemePreset[] = [
     colors: {
       light: {
         background: "#ffffff",
-        primary: "#00ab4f",
-        eta: "#f37a22",
-        secondary: "#00ab4f",
+        primary: "#00853f",
+        eta: "#a64a00",
+        secondary: "#00853f",
       },
       dark: {
         background: "#404040",
-        primary: "#00ab4f",
+        primary: "#4fcc8b",
         eta: "#f37a22",
-        secondary: "#00ab4f",
+        secondary: "#4fcc8b",
       },
     },
   },
